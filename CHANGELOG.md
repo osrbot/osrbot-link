@@ -2,6 +2,16 @@
 
 [Product overview](README.md) · [简体中文](README_CN.md) · [Downloads](https://github.com/osrbot/osrbot-link/releases)
 
+## OSRBOT Link 1.0.2
+
+- Improved keyboard forwarding through remote desktop sessions, including punctuation and numeric keypad input.
+- Windowed and fullscreen modes now use the same control area. Moving into the black bars or leaving the workspace releases input and cancels quick paste.
+- Improved Shift+Esc handling and reduced the risk of stuck keys when USB writes stall.
+- Ubuntu: fixed keypad decimal input on X11 and added a missing system dependency to the DEB package.
+- Updated the Go runtime and networking libraries to include HTTP security fixes.
+
+[Downloads / 下载](https://github.com/osrbot/osrbot-link/releases/tag/v1.0.2)
+
 ## OSRBOT Link 1.0.1
 
 - Restarting LAN control invalidates pending connections from the previous session.
