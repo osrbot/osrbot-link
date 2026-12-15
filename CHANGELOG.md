@@ -4,10 +4,12 @@
 
 ## OSRBOT Link 1.0.2
 
-- Improved keyboard forwarding through remote desktop sessions, including punctuation and numeric keypad input.
+- Improved remote desktop input for Shift and Ctrl combinations, punctuation and the numeric keypad.
+- Fixed missed single wheel steps and pointer jumps when connecting or disconnecting. Back and forward mouse buttons are now supported.
+- In desktop mode, moving the pointer outside the LAN viewer's picture pauses keyboard and mouse input without stopping video. Click the picture to resume control.
 - Windowed and fullscreen modes now use the same control area. Moving into the black bars or leaving the workspace releases input and cancels quick paste.
 - Improved Shift+Esc handling and reduced the risk of stuck keys when USB writes stall.
-- Ubuntu: fixed keypad decimal input on X11 and added a missing system dependency to the DEB package.
+- Ubuntu: fixed keypad decimal input and extra Num Lock toggles on X11. The DEB now includes the missing dependency declaration.
 - Updated the Go runtime and networking libraries to include HTTP security fixes.
 
 [Downloads / 下载](https://github.com/osrbot/osrbot-link/releases/tag/v1.0.2)
